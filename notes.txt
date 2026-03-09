@@ -1,0 +1,3 @@
+Project Notes
+=============
+This is a Git lab project for learning version control.
